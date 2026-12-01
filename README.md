@@ -47,5 +47,8 @@ using Machine Learning.
    - Automated data ingestion
    - Weather and demand data integration
    - Regular model retraining
+
+   ## Author
+    Anuja Bodhe
      
     
